@@ -201,6 +201,15 @@
       "readmeSha256": "b029438f007468e6025d09160b0b44b1d69f291126792ff331b80d47ce2372a8"
     },
     {
+      "name": "piping-core",
+      "description": "PipingCore: a traceable Python engine for piping engineering research",
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-04T13:47:28Z",
+      "archived": false,
+      "readmePath": "README.md",
+      "readmeSha256": "1b0fd4d6a26e656068e4aae6700f0dabbaf6d58fd9cf52bbf6c5cd4d65d4b5ba"
+    },
+    {
       "name": "plantdesign-toolkit",
       "description": "Composable process plant design, techno-economic and environmental calculations: 67 explicit Python/API methods, reproducible verification and optional DWSIM integration.",
       "defaultBranch": "main",

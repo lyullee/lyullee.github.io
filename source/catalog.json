@@ -1,5 +1,5 @@
 {
-  "reviewDate": "2026-11-24",
+  "reviewDate": "2026-12-04",
   "categories": [
     [
       "monitoring-diagnostics-toolkit",
@@ -15,7 +15,8 @@
       "process-monitoring-toolkit",
       "process-risk-consequence-toolkit",
       "lh2-process-simulator",
-      "pha-core-public"
+      "pha-core-public",
+      "piping-core"
     ],
     [
       "saga-py",
@@ -90,6 +91,7 @@
     "lh2-process-simulator": "LH₂ Process Simulator",
     "pha-core-public": "PHA Core",
     "lpg-fire-simulator": "LPG Fire Simulator",
-    "hydrogen-mlip-md": "Hydrogen Lab"
+    "hydrogen-mlip-md": "Hydrogen Lab",
+    "piping-core": "PipingCore"
   }
 }
