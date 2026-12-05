@@ -123,10 +123,10 @@
       "name": "lh2dt_models",
       "description": "First-principles liquid-hydrogen component and network models",
       "defaultBranch": "main",
-      "pushedAt": "2026-12-05T08:17:33Z",
+      "pushedAt": "2026-12-05T14:28:22Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "9cb90ddace550519781be539bb9506f4e156c980cc375463f7b77215768e3d93"
+      "readmeSha256": "f789ba59e0b0115bced1509882f4096bfe737443e31589f37ca37ccff1279bd0"
     },
     {
       "name": "lh2poolx",
