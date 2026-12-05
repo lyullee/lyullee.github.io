@@ -6,334 +6,334 @@
       "name": "adm1-tea-lca",
       "description": "Recorded ADM1 biomethane simulation, reconstructed TEA/LCA, finite-grid optimization and sensitivity workflow.",
       "defaultBranch": "main",
-      "pushedAt": "2026-10-24T03:21:35Z",
+      "pushedAt": "2026-12-05T02:34:35Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "a7bf2bd1db21d07bbafa2e164604d06e9c2369937a73e77a78adeb5a286b7eb8"
+      "readmeSha256": "cbbf162c63c7c423bfa1985673ed7efde96387d6ec87557051f97f81fa204f4a"
     },
     {
       "name": "ammonia-supply-risk",
       "description": "Python screening utilities for ammonia supply systems: material damage proxies, conditional multipliers, and mutually exclusive protection-path frequencies.",
       "defaultBranch": "main",
-      "pushedAt": "2026-10-22T07:54:29Z",
+      "pushedAt": "2026-12-05T02:34:35Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "55cbe8a172fdd57596e4300f7fdc4a6a0b70b8260e9fa77d9476e412aba53762"
+      "readmeSha256": "fa985ceff34086b84056617f3ef20e744d5e2a348c2c820029e33292c14bd70b"
     },
     {
       "name": "api581-risk-analysis",
       "description": "Unofficial, independently authored Python calculations and workflows for API-RP-581 risk-based inspection; original code only, standards excluded.",
       "defaultBranch": "main",
-      "pushedAt": "2026-10-26T04:43:19Z",
+      "pushedAt": "2026-12-05T02:34:35Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "d5247dd774c935923dbc0a0af5e9bdd6568976da0122a0246328dca3166a89c9"
+      "readmeSha256": "ce4d5a1ae21ea1443e288471cffb05ada4e11e256891ad1016a8a8c3465bc963"
     },
     {
       "name": "degadisx",
       "description": "Python reimplementation of EPA DEGADIS 2.1",
       "defaultBranch": "main",
-      "pushedAt": "2026-09-12T14:42:43Z",
+      "pushedAt": "2026-12-05T02:34:35Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "82e5d9bb26d0a67dc2db7632fec10ad4a4ac99f97c7e96c7f9bec3ded877442f"
+      "readmeSha256": "9670107865d7bb87e75388253a9b9d968ac611b3118c45f5711b3acbe71aa616"
     },
     {
       "name": "degali",
       "description": "DEGALI (Dense Gas Dispersion for Liquid Hydrogen) is a research-grade Python model for cryogenic hydrogen release and atmospheric dispersion analysis.",
       "defaultBranch": "main",
-      "pushedAt": "2026-10-22T07:51:49Z",
+      "pushedAt": "2026-12-05T02:34:35Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "d6d1c4fc33fe32ce46d5932ef2ef543df30580f99f22be26e23787183018258b"
+      "readmeSha256": "e29a6e8395e08548bc5942b58648c52e90dc66e297f687bec7df6cc3f79c43a8"
     },
     {
       "name": "DynamicLH2PoolX",
       "description": "Dynamic, evidence-qualified liquid-hydrogen pool source-term model for declared ground inflow.",
       "defaultBranch": "main",
-      "pushedAt": "2026-10-09T08:18:25Z",
+      "pushedAt": "2026-12-05T02:34:40Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "b3cbac206ee6b3e67ceb78ddc8ba7cfd7ddd87bf50c160986f29f3bfe97a810d"
+      "readmeSha256": "fb1fa05941e5a140b8b641f7672dc966d5409522a732d5ce1716b99640d16dcd"
     },
     {
       "name": "h2physics",
       "description": "Composable Python models for hydrogen production, storage, transfer and safety research.",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-02T23:04:58Z",
+      "pushedAt": "2026-12-05T02:35:05Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "98b5dadc3732e94f206f93405b5f2406c66493e6bed96a932d308d86bebfc5df"
+      "readmeSha256": "83d51d999882629d02be9b20049e45639e721669ccc0b3423b4a7feda28a8315"
     },
     {
       "name": "human-reliability-toolkit",
       "description": "Composable, evidence-qualified human reliability and process-risk research models with source-qualified numeric data and Python APIs.",
       "defaultBranch": "main",
-      "pushedAt": "2026-10-26T07:18:17Z",
+      "pushedAt": "2026-12-05T02:34:40Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "3fd4d57a1bbbd9b45bd6dc45b5f86231e2f7094d47f3b86b18836df12f29fd85"
+      "readmeSha256": "d6f7b186530b1cb6c9c2ff82a68a6248182d61b2eb02984f9ad52e2966e3c556"
     },
     {
       "name": "hydrogen-local-energetics",
       "description": "Reproducibility data and code for local hydrogen energetics and lattice-controlled mobility",
       "defaultBranch": "main",
-      "pushedAt": "2026-08-25T05:28:28Z",
+      "pushedAt": "2026-12-05T02:34:40Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "286303586ca5f5f15ed7ee9d3b4148f25028fa34f7ce1ba0796eff044e53e573"
+      "readmeSha256": "fb3b9ea23b8085d1b969f9948139ba09b8b7d36f51780140e1cfb7381c664f6f"
     },
     {
       "name": "hydrogen-mlip-md",
       "description": "Hydrogen Lab: MACE/CHGNet and ASE workflows for hydrogen diffusion, trapping, NEB migration and tensile response.",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-24T02:12:41Z",
+      "pushedAt": "2026-12-05T02:34:39Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "d723bf43c09ec6d922198ece352a98e50ef978b6c449b67821a8a5a3ec037516"
+      "readmeSha256": "139ff24a2ddec6c39a30983c9653d4a0cc27fa3529b67c0b71c2451a8646e0c9"
     },
     {
       "name": "hydrogen-station-sim",
       "description": "Physics-based hydrogen refueling station digital twin with sensor HAZOP and 3D monitoring.",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-11T05:32:23Z",
+      "pushedAt": "2026-12-05T02:34:44Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "52e3279a5cfc5077c8ec3201b7c55e8c843871f381604adbaf1545dbae778318"
+      "readmeSha256": "c96bf753db437c6c8887d9941554351ecc8405f2425a5dc9b84bfea617529efb"
     },
     {
       "name": "lh2-process-simulator",
       "description": "Source-visible LH2 component editor and reusable physics models with synthetic tank scenarios; no facility data.",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-24T01:56:49Z",
+      "pushedAt": "2026-12-05T02:34:44Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "33c3f00090a6fe508efad701041bf15a9bf38de7a723866bb03ea6f2ecb76ed4"
+      "readmeSha256": "603bd13396e4233e762782af0cb9608712f55adfc0316f63647a41b8ea6290cf"
     },
     {
       "name": "lh2-psv-tno-risk",
       "description": "Research record for LH2 tank self-pressurization, PSV release, and TNO conditional-risk analysis",
       "defaultBranch": "main",
-      "pushedAt": "2026-10-02T15:08:53Z",
+      "pushedAt": "2026-12-05T02:34:44Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "f22f03fb6c1488d89f444214ee106f0a0b888b0e8778bc9dfca96bf9684c272d"
+      "readmeSha256": "1da9e07342fda2080533af346450e622f855f6db71c8871e7970b5a011909b54"
     },
     {
       "name": "lh2dt_models",
       "description": "First-principles liquid-hydrogen component and network models",
       "defaultBranch": "main",
-      "pushedAt": "2026-10-22T07:51:51Z",
+      "pushedAt": "2026-12-05T02:34:44Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "6a1ee4f59bc060ca467ab605079600c6b0b7f494cb1f004ddc146d94e8280507"
+      "readmeSha256": "8f6877b48222b9d2cb71380866ed6ed679e3256d16eefa8f748c1b1efe3c61dd"
     },
     {
       "name": "lh2poolx",
       "description": "Evidence-qualified liquid-hydrogen pool source terms for dispersion models",
       "defaultBranch": "main",
-      "pushedAt": "2026-10-09T08:18:23Z",
+      "pushedAt": "2026-12-05T02:34:44Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "2498d8a10eb74e88abe575beb98a0f0fd48d23d4785f159d4c0ffa3200a8f26f"
+      "readmeSha256": "60a783ada591a73cdb284554cbe34e89db231c9b0f94142d86b08b06a342e180"
     },
     {
       "name": "lpg-fire-simulator",
       "description": "Source-visible LPG fire-exposure and pressure-relief comparison app with generic tank and valve examples.",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-24T01:56:40Z",
+      "pushedAt": "2026-12-05T02:34:48Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "69cde9bc02399163d56c879c84129532ffde631958e0d108026410f54f5e779c"
+      "readmeSha256": "a671dc2979ef803b1aa0dfe1774da8ad7828a33ab4eeea1abf914884caed7fef"
     },
     {
       "name": "materials-corrosion-toolkit",
       "description": "Research-alpha Python toolkit for modular materials, corrosion and integrity calculations with explicit contracts, units and validation scope.",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-02T23:51:33Z",
+      "pushedAt": "2026-12-05T02:34:49Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "4868340504e73dd2923549a2507984fa29f8093426e1d72a3d8bff7b6c833995"
+      "readmeSha256": "0b88562a02d29d00e2ddffac8dcfe765affda7c7c97ebcfbfc7c0577237ac5c3"
     },
     {
       "name": "monitoring-diagnostics-toolkit",
       "description": "Equipment-specific process monitoring in Python: explicit SI inputs, physical residuals, normal references, causal alarms, and reproducible validation evidence.",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-06T02:42:54Z",
+      "pushedAt": "2026-12-05T02:34:48Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "33caa8f28b08c1c6b27ef88bb097c8a3d65b88181d1a49643749250dbc05be2d"
+      "readmeSha256": "090bb7e8594f5695b916a173b2f337ef2790b61c47f69080883ab2d61570a024"
     },
     {
       "name": "nbcp-magnetocaloric-quantum-spectral-flow",
       "description": "Reproducible Cryogenics study with N=18 model-transfer gates and a complete IBM Kingston QPU benchmark.",
       "defaultBranch": "main",
-      "pushedAt": "2026-10-12T20:33:13Z",
+      "pushedAt": "2026-12-05T02:34:48Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "83b9701a0ab0d33480979acaa0b14823ad68a5d138a9ade0448d0d54a24cffbe"
+      "readmeSha256": "6d85a93aaa66aa514ef524b06dca4d9065f2e48cdac9e44cc359e52417b0740e"
     },
     {
       "name": "pha-core-public",
       "description": "Source-visible static FTA, LOPA and low-demand SIL workbench with synthetic examples. All rights reserved.",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-24T01:56:32Z",
+      "pushedAt": "2026-12-05T02:34:48Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "021798ef83dfa1a33ceda8c0740b3e474500a72ef45696211b59393a36d200f4"
+      "readmeSha256": "a9f0e47b2447af9b573bf99c5a2efa07d2cd65878a7b6a70c78528680c984ff5"
     },
     {
       "name": "pifira",
       "description": "Pressure-based inverse fire heat-flux and effective-area analysis for LPG and LH2 tanks",
       "defaultBranch": "main",
-      "pushedAt": "2026-09-04T03:24:51Z",
+      "pushedAt": "2026-12-05T02:34:53Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "2523cfd0f4ba4f89ca14a6969d3b17b05e9de8d2e4fcb3f3dc2fc940e2e56261"
+      "readmeSha256": "e5baa62f90fad2264863c9e7d23cf971582af6ae2f5b9fe9b58a0c30c9d21209"
     },
     {
       "name": "pipeline-safety-toolkit",
       "description": "Composable Python pipeline engineering with explicit contracts and reproducible verification. Research alpha; bounded verification scope is documented.",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-02T23:32:20Z",
+      "pushedAt": "2026-12-05T02:34:53Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "b029438f007468e6025d09160b0b44b1d69f291126792ff331b80d47ce2372a8"
+      "readmeSha256": "73094aa6f2fc3e95aa7c925c3650d3aefabf4df74d44248b02ef27f75a6e84d3"
     },
     {
       "name": "piping-core",
       "description": "PipingCore: a traceable Python engine for piping engineering research",
       "defaultBranch": "main",
-      "pushedAt": "2026-12-04T13:47:28Z",
+      "pushedAt": "2026-12-05T02:34:53Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "1b0fd4d6a26e656068e4aae6700f0dabbaf6d58fd9cf52bbf6c5cd4d65d4b5ba"
+      "readmeSha256": "5d4321952902ee682503b85a374d670dda65523d023c81d77c6f9506b704cf30"
     },
     {
       "name": "plantdesign-toolkit",
       "description": "Composable process plant design, techno-economic and environmental calculations: 67 explicit Python/API methods, reproducible verification and optional DWSIM integration.",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-04T15:39:55Z",
+      "pushedAt": "2026-12-05T02:34:53Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "f1e7157c743e7fcbb264910d01e8ee0cae89fe6199db6f54f9afc086ce1ce814"
+      "readmeSha256": "2b1539bedc48697dc9d49181f2ad7099cb0d9f776ab4cff5a8ca0245f5af064f"
     },
     {
       "name": "plumeswift",
       "description": "Fast 3D gas leak dispersion. Independent Python port of QES v2.3.1.",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-11T16:20:49Z",
+      "pushedAt": "2026-12-05T02:34:53Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "d955625d4acad42c4f7c5daba5551262834c46e462ab1f37be45f540406cda48"
+      "readmeSha256": "8aec41d706883bd7facdaa843536c2c67ca17b92ea3507a0a85b87b7019e40e8"
     },
     {
       "name": "prism",
       "description": "PRISM — Process Risk Integration and Scenario Modeling; optional LH2 analysis, auditable model coupling and literature-based frequencies.",
       "defaultBranch": "main",
-      "pushedAt": "2026-10-18T14:15:36Z",
+      "pushedAt": "2026-12-05T02:34:58Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "df2d824932f66cb6189baba3255d7cae0bdc6efa35037963417aad35f1149eb5"
+      "readmeSha256": "953776c461d34fe9aa8a6f7067271552d42444b40c60ea6e5b1b91ad758178be"
     },
     {
       "name": "prism-dynasense",
       "description": "Local hydrogen release and thermal-exposure screening with PRISM dose/probit functions, direct-model Sobol sensitivity analysis, and an offline results dashboard.",
       "defaultBranch": "main",
-      "pushedAt": "2026-10-22T07:51:53Z",
+      "pushedAt": "2026-12-05T02:34:58Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "f6503922f5751ca9d170a173450e63e5c55ec45158e099822d9e96758a496ab3"
+      "readmeSha256": "d46f7a96374b9b3131e316083e11d745d17b43cd16acd855be3aefb31ff07ec8"
     },
     {
       "name": "process-monitoring-toolkit",
       "description": "Composable Python toolkit for process-signal anomaly detection, fault monitoring, CoolProp residuals, and reproducible research.",
       "defaultBranch": "main",
-      "pushedAt": "2026-10-25T14:42:30Z",
+      "pushedAt": "2026-12-05T02:34:58Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "756bcc61832633f7f2bb8e680bd8b5d24bb95eae84ac0bb86e92cca11ad31e8e"
+      "readmeSha256": "08315069a9e9be3a933921fa6c2005ed0cd49a68b1fefa6dd6aa552410395fec"
     },
     {
       "name": "process-risk-consequence-toolkit",
       "description": "Independent consequence screening and dense-gas research toolkit. Apache-2.0. Not affiliated with CCPS or AIChE.",
       "defaultBranch": "main",
-      "pushedAt": "2026-10-26T08:22:28Z",
+      "pushedAt": "2026-12-05T02:34:58Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "3e2d00dbdbe2f25c29df1d57afcd0d80bce69617aeaa3f70172d8ddedb7c0a19"
+      "readmeSha256": "911e6b037453b799863964c4a6c80def0316cfdaf2a922d93301f6c26dc8578a"
     },
     {
       "name": "psa-dyna",
       "description": "Physics-based non-isothermal dynamic PSA/VPSA model with explicit validation and guarded DWSIM coupling.",
       "defaultBranch": "main",
-      "pushedAt": "2026-10-24T03:10:31Z",
+      "pushedAt": "2026-12-05T02:34:58Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "d3cc68be104558d607ddcbb8dea88a31cb26177221189d63f9105f650358d7d1"
+      "readmeSha256": "19ba8ebd50f891e903c8758f46131098667e9a680ee37ae32f0c78877fef691c"
     },
     {
       "name": "psa-qae-resource-audit",
       "description": "Reproducibility archive for pressure-consistent hydrogen PSA/membrane operation, probability-event oracle resources, and a two-bit IBM QPU probe.",
       "defaultBranch": "main",
-      "pushedAt": "2026-10-22T07:51:57Z",
+      "pushedAt": "2026-12-05T02:35:03Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "26c25b5ea01ef39ba6e4ae03c6172df963125ef943400751f1a5934b4e9f07b7"
+      "readmeSha256": "c529f807c9a9d9d2e2143db67e2ec1a427b20733110def8637558e2f347eff49"
     },
     {
       "name": "qsafety-qae",
       "description": "Quantum amplitude-estimation research for finite-mixture safety and reliability models, with classical baselines, Qiskit circuit checks, and opt-in IBM QPU execution.",
       "defaultBranch": "main",
-      "pushedAt": "2026-10-09T14:44:17Z",
+      "pushedAt": "2026-12-05T02:35:02Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "ef396c55e3ec42fefc525dc8cee7589e6592ed610c0597f955cb9ba57a2c0d20"
+      "readmeSha256": "f8979af8d42a590da06f5d356a6169d609784202dbf83165f1ca46c4a6421ea0"
     },
     {
       "name": "rotorvibe",
       "description": "Composable rotating-machine vibration analysis for Python, with explicit signal contracts, experimental diagnostics, reproducible evidence and documented transfer limits.",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-04T09:06:40Z",
+      "pushedAt": "2026-12-05T02:35:03Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "3ae4b48abe666758cd55e3fe397943cc0da52e55d1cb5f0608b0ac180d7da9b5"
+      "readmeSha256": "741d7c79619fb4134479e99618dabcc1554e07329a435ad65c134bc7c9ac4a17"
     },
     {
       "name": "saga-py",
       "description": "Python/FastAPI gas-safety knowledge assistant with document-grounded Korean/English chat, HAZOP retrieval, and digital-twin explanation APIs.",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-11T05:29:58Z",
+      "pushedAt": "2026-12-05T02:35:03Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "911e3791c5d3a80e231f86415915cc97374e123b962e5782eaf963b4273d2156"
+      "readmeSha256": "a1b9e1c742dece2fb17dc1719fa61170df11e43f3d0c7422875647199a26e087"
     },
     {
       "name": "saga-sts",
       "description": "Earlier Java/Spring Tool Suite edition of SAGA, preserved separately from saga-py.",
       "defaultBranch": "main",
-      "pushedAt": "2026-10-01T14:55:29Z",
+      "pushedAt": "2026-12-05T02:35:03Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "cb43a0d9f7c22ca3a53fe31d7bc4b667e9f68854f1006cb83f2c1e642dee417f"
+      "readmeSha256": "d520548ccfe3fc357af1907febd2789f981a4e136d8884d1ccdc1bda4449da45"
     },
     {
       "name": "slabx",
       "description": "Python reimplementation of the SLAB dense-gas dispersion model",
       "defaultBranch": "main",
-      "pushedAt": "2026-10-01T14:15:25Z",
+      "pushedAt": "2026-12-05T02:35:07Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "0c0e190e7a861aa08699de7d292babed0cc25dc5e44692e864c88cd1348febfd"
+      "readmeSha256": "08c48c13de8521cf2083d4078251c8e3ca27ed3a4cea1dc79f29391cbb4e5cfc"
     },
     {
       "name": "slabx-lh2",
       "description": "Liquid hydrogen extensions and an applicability criterion for the SLAB dense-gas dispersion model",
       "defaultBranch": "main",
-      "pushedAt": "2026-10-06T13:53:10Z",
+      "pushedAt": "2026-12-05T02:35:07Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "82203019e0581ead7fa5a95e22bde4fa23a3401690761d7e02a068032ffcabc1"
+      "readmeSha256": "407194e61cd2a0ca2521cc29ce26c591e9e0cb53ffb90b2fbe09718b5aa4527c"
     }
   ]
 }

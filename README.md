@@ -4,6 +4,14 @@
 
 A static, multilingual personal research homepage based on the public profile at [lyullee/lyullee](https://github.com/lyullee/lyullee). English is the default; Korean, Simplified Chinese, Japanese, French, German, Spanish and Hindi have their own shareable URLs. The English version preserves detailed project evidence; other languages use the existing localized portfolio summaries.
 
+<!-- readme-navigation:start -->
+**On this page**
+
+[Hosting](#hosting)
+[Update the content](#update-the-content) · [Local preview](#local-preview)
+[Research context](#research-context)
+<!-- readme-navigation:end -->
+
 ## Hosting
 
 GitHub Pages publishes the committed `docs/` directory from the `main` branch. No paid hosting, database, API key, runtime backend or third-party font/CDN is required. Changes pushed to the published directory trigger GitHub's normal Pages deployment.
