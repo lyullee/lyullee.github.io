@@ -16,7 +16,8 @@
       "process-risk-consequence-toolkit",
       "lh2-process-simulator",
       "pha-core-public",
-      "piping-core"
+      "piping-core",
+      "pressure-vessel-core"
     ],
     [
       "saga-py",
@@ -37,7 +38,8 @@
       "lpg-fire-simulator"
     ],
     [
-      "ammonia-supply-risk"
+      "ammonia-supply-risk",
+      "ress-ammonia-safety-portfolios"
     ],
     [
       "materials-corrosion-toolkit",
@@ -92,6 +94,8 @@
     "pha-core-public": "PHA Core",
     "lpg-fire-simulator": "LPG Fire Simulator",
     "hydrogen-mlip-md": "Hydrogen Lab",
-    "piping-core": "PipingCore"
+    "piping-core": "PipingCore",
+    "pressure-vessel-core": "PressureVesselCore",
+    "ress-ammonia-safety-portfolios": "Ammonia Safety Portfolios"
   }
 }

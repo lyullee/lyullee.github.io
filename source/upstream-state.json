@@ -228,6 +228,15 @@
       "readmeSha256": "8aec41d706883bd7facdaa843536c2c67ca17b92ea3507a0a85b87b7019e40e8"
     },
     {
+      "name": "pressure-vessel-core",
+      "description": "Selected pressure-vessel calculations and evidence checks for ASME BPVC VIII-1 (2017).",
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-06T08:43:19Z",
+      "archived": false,
+      "readmePath": "README.md",
+      "readmeSha256": "1f4b87fd973a7cc5d16c6d4b5de1c389761b8551bdc7e021860b766df295cb6f"
+    },
+    {
       "name": "prism",
       "description": "PRISM — Process Risk Integration and Scenario Modeling; optional LH2 analysis, auditable model coupling and literature-based frequencies.",
       "defaultBranch": "main",
@@ -289,6 +298,15 @@
       "archived": false,
       "readmePath": "README.md",
       "readmeSha256": "f8979af8d42a590da06f5d356a6169d609784202dbf83165f1ca46c4a6421ea0"
+    },
+    {
+      "name": "ress-ammonia-safety-portfolios",
+      "description": "Original aggregate results and figures for the RESS ammonia supply safety portfolios study.",
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-06T07:51:58Z",
+      "archived": false,
+      "readmePath": "README.md",
+      "readmeSha256": "6362d8bfc992a2b584878a6b297842ced0609c611ab67259eaf65c805ff949af"
     },
     {
       "name": "rotorvibe",
