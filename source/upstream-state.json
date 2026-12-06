@@ -231,10 +231,10 @@
       "name": "pressure-vessel-core",
       "description": "Selected pressure-vessel calculations and evidence checks for ASME BPVC VIII-1 (2017).",
       "defaultBranch": "main",
-      "pushedAt": "2026-12-06T08:43:19Z",
+      "pushedAt": "2026-12-06T14:10:27Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "1f4b87fd973a7cc5d16c6d4b5de1c389761b8551bdc7e021860b766df295cb6f"
+      "readmeSha256": "2cfbaa065a442d26127c2c512487ca63ee2a10663f7668adea7194bcca20be9e"
     },
     {
       "name": "prism",
