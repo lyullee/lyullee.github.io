@@ -213,10 +213,10 @@
       "name": "piping-core-h2",
       "description": "Python toolkit for hydrogen piping calculations and local Snapshot workflows.",
       "defaultBranch": "main",
-      "pushedAt": "2026-12-07T02:02:11Z",
+      "pushedAt": "2026-12-07T02:14:05Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "48d4b178daa4cc34c68badb49cec10edfbc10d3659cb671e3df0c8a131b293a5"
+      "readmeSha256": "88cf3319ee145c1ec904f93344ab0bafd146fe87b2ce5e2bf82c524a42ed59ff"
     },
     {
       "name": "plantdesign-toolkit",
@@ -240,10 +240,10 @@
       "name": "pressure-vessel-core",
       "description": "Selected pressure-vessel calculations and evidence checks for ASME BPVC VIII-1 (2017).",
       "defaultBranch": "main",
-      "pushedAt": "2026-12-06T14:10:27Z",
+      "pushedAt": "2026-12-07T04:29:06Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "2cfbaa065a442d26127c2c512487ca63ee2a10663f7668adea7194bcca20be9e"
+      "readmeSha256": "be9dea1f73d4a2c6225c53b3353e7c0b5087d8632cde545f742f8d6631b21df0"
     },
     {
       "name": "prism",
