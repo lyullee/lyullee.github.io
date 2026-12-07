@@ -17,7 +17,8 @@
       "lh2-process-simulator",
       "pha-core-public",
       "piping-core",
-      "pressure-vessel-core"
+      "pressure-vessel-core",
+      "piping-core-h2"
     ],
     [
       "saga-py",
@@ -96,6 +97,7 @@
     "hydrogen-mlip-md": "Hydrogen Lab",
     "piping-core": "PipingCore",
     "pressure-vessel-core": "PressureVesselCore",
-    "ress-ammonia-safety-portfolios": "Ammonia Safety Portfolios"
+    "ress-ammonia-safety-portfolios": "Ammonia Safety Portfolios",
+    "piping-core-h2": "Piping Core H₂"
   }
 }

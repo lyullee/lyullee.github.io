@@ -210,6 +210,15 @@
       "readmeSha256": "5d4321952902ee682503b85a374d670dda65523d023c81d77c6f9506b704cf30"
     },
     {
+      "name": "piping-core-h2",
+      "description": "Python toolkit for hydrogen piping calculations and local Snapshot workflows.",
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-07T02:02:11Z",
+      "archived": false,
+      "readmePath": "README.md",
+      "readmeSha256": "48d4b178daa4cc34c68badb49cec10edfbc10d3659cb671e3df0c8a131b293a5"
+    },
+    {
       "name": "plantdesign-toolkit",
       "description": "Composable process plant design, techno-economic and environmental calculations: 67 explicit Python/API methods, reproducible verification and optional DWSIM integration.",
       "defaultBranch": "main",
