@@ -312,10 +312,10 @@
       "name": "ress-ammonia-safety-portfolios",
       "description": "Original aggregate results and figures for the RESS ammonia supply safety portfolios study.",
       "defaultBranch": "main",
-      "pushedAt": "2026-12-06T07:51:58Z",
+      "pushedAt": "2026-12-12T06:35:25Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "6362d8bfc992a2b584878a6b297842ced0609c611ab67259eaf65c805ff949af"
+      "readmeSha256": "7e5e421c079c4ec2c0dcb22e1272dedb31ba7f28083666f963b51d84a9526b56"
     },
     {
       "name": "rotorvibe",
