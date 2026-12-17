@@ -366,10 +366,10 @@
       "name": "SwiftFlowDispersion",
       "description": "Fast 3D gas dispersion for industrial digital twins",
       "defaultBranch": "main",
-      "pushedAt": "2026-12-11T00:30:21Z",
+      "pushedAt": "2026-12-17T16:50:26Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "66acda50e3ee4811572a92ef1af03cc6c8ab0a9062d7c6d4c16cd2b567fd0bc1"
+      "readmeSha256": "c89b75717a8bb6a9cc56f1f52af76c241addbd476c3deff6302f1983c14d98f3"
     }
   ]
 }
