@@ -41,7 +41,7 @@
     ],
     [
       "ammonia-supply-risk",
-      "ress-ammonia-safety-portfolios"
+      "ammonia-safety-portfolios"
     ],
     [
       "materials-corrosion-toolkit",
@@ -98,7 +98,7 @@
     "hydrogen-mlip-md": "Hydrogen Lab",
     "piping-core": "PipingCore",
     "pressure-vessel-core": "PressureVesselCore",
-    "ress-ammonia-safety-portfolios": "Ammonia Safety Portfolios",
+    "ammonia-safety-portfolios": "Ammonia Safety Portfolios",
     "piping-core-h2": "Piping Core H₂",
     "SwiftFlowDispersion": "SwiftFlow Dispersion"
   }

@@ -12,6 +12,15 @@
       "readmeSha256": "cbbf162c63c7c423bfa1985673ed7efde96387d6ec87557051f97f81fa204f4a"
     },
     {
+      "name": "ammonia-safety-portfolios",
+      "description": "Reproduction data, verification code and figures for risk-based screening and cost optimization of ammonia supply safety portfolios.",
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-22T08:16:19Z",
+      "archived": false,
+      "readmePath": "README.md",
+      "readmeSha256": "ef809d5a64b09089e2d45c7926f0cd5f1ae843f7a53278cf43a0704d9d8529d3"
+    },
+    {
       "name": "ammonia-supply-risk",
       "description": "Python screening utilities for ammonia supply systems: material damage proxies, conditional multipliers, and mutually exclusive protection-path frequencies.",
       "defaultBranch": "main",
@@ -307,15 +316,6 @@
       "archived": false,
       "readmePath": "README.md",
       "readmeSha256": "f8979af8d42a590da06f5d356a6169d609784202dbf83165f1ca46c4a6421ea0"
-    },
-    {
-      "name": "ress-ammonia-safety-portfolios",
-      "description": "Original aggregate results and figures for the RESS ammonia supply safety portfolios study.",
-      "defaultBranch": "main",
-      "pushedAt": "2026-12-19T06:46:30Z",
-      "archived": false,
-      "readmePath": "README.md",
-      "readmeSha256": "fef2a693516f474cddba2cdb236a0c821131b1c3968a3414baf1a7beb67fff21"
     },
     {
       "name": "rotorvibe",
