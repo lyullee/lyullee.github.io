@@ -5,3 +5,5 @@
 .contact-links .email-label{font-size:12px;color:var(--muted);margin:0}.contact-links .email{padding-top:6px}.contact-links .secondary-email{font-size:13px;max-width:none;margin:17px 0 23px}.contact-links .secondary-email a{border-bottom:1px solid var(--line)}
 
 .brand-alias{font-size:.85em;font-weight:400;color:var(--muted)}
+
+.publications{border-top:1px solid var(--line)}.publication-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.publication{padding:27px;border:1px solid var(--line);background:#fff;overflow-wrap:anywhere}.publication h3{font-size:21px;line-height:1.4;margin-bottom:16px}.publication p{font-size:14px;color:var(--muted);margin:12px 0}.publication p a{color:var(--accent);text-decoration:underline}.publication p:last-child{margin-bottom:0}@media(max-width:760px){.publication-grid{grid-template-columns:1fr}.publication{padding:22px}nav{flex-wrap:wrap;justify-content:flex-start;column-gap:15px}}
