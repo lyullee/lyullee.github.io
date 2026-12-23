@@ -9,6 +9,7 @@ The owner authorized automatic updates of the profile README and research websit
 - Default language: English; Korean, Simplified Chinese, Japanese, French, German, Spanish and Hindi remain linked and complete.
 - Display name: **Ugwiyeon Lee (Lyul Lee)**, with the alternate name inline.
 - Primary contact: **lyullee@gmail.com**. Secondary: **lyullee@kgs.or.kr**.
+- The journal publication list includes papers with verified first, co-first, or corresponding authorship by Ugwiyeon Lee. Maintain the same eligibility and article order across all eight languages. Omit journal impact-factor metrics and ranking explanations from the public portfolio.
 
 ## Each run
 
