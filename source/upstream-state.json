@@ -51,7 +51,7 @@
       "name": "degali",
       "description": "DEGALI (Dense Gas Dispersion for Liquid Hydrogen) is a research-grade Python model for cryogenic hydrogen release and atmospheric dispersion analysis.",
       "defaultBranch": "main",
-      "pushedAt": "2026-12-05T02:34:35Z",
+      "pushedAt": "2026-12-24T06:56:22Z",
       "archived": false,
       "readmePath": "README.md",
       "readmeSha256": "e29a6e8395e08548bc5942b58648c52e90dc66e297f687bec7df6cc3f79c43a8"
