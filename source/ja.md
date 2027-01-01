@@ -23,7 +23,7 @@
 
 プロセス異常監視、人間信頼性、リスクベース検査、バイオメタンTEAと部分環境会計にも研究を拡張しています。
 
-> 英語版メインREADMEをもとにした各言語向けガイドです。41プロジェクトの目的・機能・根拠の範囲を要約しています。詳細は英語版と各リポジトリをご参照ください。確認日：2026-12-22。今回の更新では検証計算を独立に再実行していません。
+> 英語版メインREADMEをもとにした各言語向けガイドです。42プロジェクトの目的・機能・根拠の範囲を要約しています。詳細は英語版と各リポジトリをご参照ください。確認日：2026-12-31。今回の更新では検証計算を独立に再実行していません。
 
 ## 学術誌論文
 
@@ -88,6 +88,12 @@ Wonsik Oh, **Ugwiyeon Lee**, Jung-Suk Oh · 責任著者 · KCI · Journal of th
 ### [pressure-vessel-core](https://github.com/lyullee/pressure-vessel-core)
 
 ASME BPVC Section VIII, Division 1（2017 年版）の一部を対象に、37 種類の計算と根拠確認を提供する MIT ライセンスの Python ライブラリです。材料データ、線図の読取値、試験基準は利用者が入力します。GitHub の v0.1.0 wheel は上流の Python 3.12・3.14 で合成試験 7 件と README 例 2 件を通過しました。2017 年版の外圧線図と UG-84 の試験片別報告との直接比較は検証対象外です。 [v0.1.0](https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0) 0.1.0 は PyPI でも公開され、Zenodo にこのバージョンのソースが保存されています。 [PyPI 0.1.0](https://pypi.org/project/pressure-vessel-core/0.1.0/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24891668)
+
+### [gas-facility-robot-sim](https://github.com/lyullee/gas-facility-robot-sim)
+
+ガス施設5か所を模擬した780組の記録をPythonで分析し、Go2とG1の定期巡回と警報後の再点検を比較します。警報前の巡回経路は共通のため、比較対象は検知後の対応です。実地での性能は未検証です。
+
+[VALIDATION.md](https://github.com/lyullee/gas-facility-robot-sim/blob/main/VALIDATION.md) · [RESULTS.md](https://github.com/lyullee/gas-facility-robot-sim/blob/main/docs/RESULTS.md)
 
 ### [piping-core-h2](https://github.com/lyullee/piping-core-h2)
 

@@ -23,7 +23,7 @@ También trabajo en cribado de suministro de amoníaco, separación dinámica PS
 
 Mis herramientas incluyen también monitoreo de procesos, fiabilidad humana, inspección basada en riesgo y TEA/contabilidad ambiental parcial del biometano.
 
-> Guía localizada del README principal en inglés: objetivos, funciones y límites de la evidencia de los 41 proyectos. Los detalles técnicos están en la versión inglesa y en cada repositorio. Revisión: 2026-12-22; no se repitieron de forma independiente los cálculos de validación para esta actualización.
+> Guía localizada del README principal en inglés: objetivos, funciones y límites de la evidencia de los 42 proyectos. Los detalles técnicos están en la versión inglesa y en cada repositorio. Revisión: 2026-12-31; no se repitieron de forma independiente los cálculos de validación para esta actualización.
 
 ## Publicaciones científicas
 
@@ -88,6 +88,12 @@ Wonsik Oh, **Ugwiyeon Lee**, Jung-Suk Oh · Autor de correspondencia · KCI · J
 ### [pressure-vessel-core](https://github.com/lyullee/pressure-vessel-core)
 
 Biblioteca Python con licencia MIT para 37 cálculos y comprobaciones de evidencia seleccionados de ASME BPVC Sección VIII, División 1 (2017). El usuario aporta datos de materiales, lecturas de gráficos y criterios de ensayo. El wheel v0.1.0 de GitHub superó siete pruebas sintéticas y dos ejemplos del README en Python 3.12 y 3.14 según el registro original. La verificación excluye comparaciones directas con gráficos de presión externa de 2017 e informes UG-84 por probeta. [v0.1.0](https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0) La versión 0.1.0 también está disponible en PyPI y su código fuente está archivado en Zenodo. [PyPI 0.1.0](https://pypi.org/project/pressure-vessel-core/0.1.0/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24891668)
+
+### [gas-facility-robot-sim](https://github.com/lyullee/gas-facility-robot-sim)
+
+Las herramientas de Python comparan las rondas fijas y las reinspecciones tras una alarma con robots Go2 y G1 en cinco instalaciones de gas simuladas. Los 780 pares de casos comparten la ruta previa a la alarma, por lo que se compara la respuesta posterior a la detección. Falta validar el rendimiento en campo.
+
+[VALIDATION.md](https://github.com/lyullee/gas-facility-robot-sim/blob/main/VALIDATION.md) · [RESULTS.md](https://github.com/lyullee/gas-facility-robot-sim/blob/main/docs/RESULTS.md)
 
 ### [piping-core-h2](https://github.com/lyullee/piping-core-h2)
 

@@ -86,11 +86,11 @@ Wonsik Oh, **Ugwiyeon Lee**, Jung-Suk Oh · Corresponding author · KCI · Journ
 
 ## Project guide
 
-This profile covers **41 research/software projects**, grouped by purpose. Together with the profile and website repositories, the account has 43 public repositories at the review date. Project descriptions follow their public documentation; their validation results have not been independently rerun for this profile update.
+This profile covers **42 research/software projects**, grouped by purpose. Together with the profile and website repositories, the account has 44 public repositories at the review date. Project descriptions follow their public documentation; their validation results have not been independently rerun for this profile update.
 
 | Area | Projects |
 | --- | --- |
-| Process simulation and risk integration | monitoring-diagnostics-toolkit · plantdesign-toolkit · rotorvibe · pipeline-safety-toolkit · h2physics · hydrogen-station-sim · lh2dt_models · prism · prism-dynasense · psa-dyna · process-monitoring-toolkit · process-risk-consequence-toolkit · lh2-process-simulator · pha-core-public · piping-core · piping-core-h2 · pressure-vessel-core |
+| Process simulation and risk integration | monitoring-diagnostics-toolkit · plantdesign-toolkit · rotorvibe · pipeline-safety-toolkit · h2physics · hydrogen-station-sim · lh2dt_models · prism · prism-dynasense · psa-dyna · process-monitoring-toolkit · process-risk-consequence-toolkit · lh2-process-simulator · pha-core-public · piping-core · piping-core-h2 · pressure-vessel-core · gas-facility-robot-sim |
 | Safety knowledge systems | saga-py · saga-sts |
 | Release sources and dispersion | SwiftFlowDispersion · plumeswift · slabx · slabx-lh2 · degadisx · degali · lh2poolx · DynamicLH2PoolX |
 | Fire and storage-tank analysis | pifira · lh2-psv-tno-risk · lpg-fire-simulator |
@@ -106,6 +106,12 @@ This profile covers **41 research/software projects**, grouped by purpose. Toget
 MIT-licensed Python library for 37 selected calculations and evidence checks tied to ASME BPVC Section VIII, Division 1 (2017). Material data, chart readings and test criteria are supplied by the caller.
 
 The v0.1.0 GitHub wheel passed seven synthetic tests and both README examples in the upstream release checks on Python 3.12 and 3.14. Direct comparisons with the 2017 external-pressure charts and specimen-level UG-84 reports remain outside that verification. [v0.1.0](https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0) Version 0.1.0 is also available on PyPI, with a versioned source archive on Zenodo. [PyPI 0.1.0](https://pypi.org/project/pressure-vessel-core/0.1.0/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24891668)
+
+### [gas-facility-robot-sim](https://github.com/lyullee/gas-facility-robot-sim)
+
+The Python tools compare fixed patrols with post-alarm inspections by Go2 and G1 robots across five simulated gas facilities. The archive contains 780 paired cases. Both strategies share the same patrol before the alarm, so the comparison addresses the response after detection. Field performance remains unverified.
+
+[VALIDATION.md](https://github.com/lyullee/gas-facility-robot-sim/blob/main/VALIDATION.md) · [RESULTS.md](https://github.com/lyullee/gas-facility-robot-sim/blob/main/docs/RESULTS.md)
 
 ### [piping-core-h2](https://github.com/lyullee/piping-core-h2)
 
@@ -501,4 +507,4 @@ For research collaboration, hydrogen-safety modelling or scientific-software dis
 
 Consult each repository's licence, citation metadata/DOI, data policy and validation record before reuse. The descriptions here preserve the repositories' stated research boundaries; they do not independently certify safety-related outputs.
 
-<sub>Public-repository review: 2026-12-22 · 41 research projects + profile and website repositories (43 public repositories).</sub>
+<sub>Public-repository review: 2026-12-31 · 42 research projects + profile and website repositories (44 public repositories).</sub>

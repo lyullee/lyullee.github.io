@@ -23,7 +23,7 @@ Mes travaux couvrent aussi la présélection des systèmes d’ammoniac, la sép
 
 Mes outils couvrent désormais aussi la surveillance des procédés, la fiabilité humaine, l’inspection fondée sur le risque et la TEA/comptabilité environnementale partielle du biométhane.
 
-> Guide localisé du README principal en anglais : objectifs, fonctions et limites des preuves pour 41 projets. Les détails techniques figurent dans la version anglaise et les dépôts. Revue : 2026-12-22 ; les calculs de validation n’ont pas été réexécutés indépendamment pour cette mise à jour.
+> Guide localisé du README principal en anglais : objectifs, fonctions et limites des preuves pour 42 projets. Les détails techniques figurent dans la version anglaise et les dépôts. Revue : 2026-12-31 ; les calculs de validation n’ont pas été réexécutés indépendamment pour cette mise à jour.
 
 ## Publications scientifiques
 
@@ -88,6 +88,12 @@ Wonsik Oh, **Ugwiyeon Lee**, Jung-Suk Oh · Auteur correspondant · KCI · Journ
 ### [pressure-vessel-core](https://github.com/lyullee/pressure-vessel-core)
 
 Bibliothèque Python sous licence MIT couvrant 37 calculs et contrôles de justificatifs sélectionnés de l’ASME BPVC Section VIII, Division 1 (2017). Les données de matériaux, lectures d’abaques et critères d’essai viennent de l’utilisateur. Le wheel GitHub v0.1.0 a passé sept tests synthétiques et deux exemples du README sous Python 3.12 et 3.14 selon le rapport amont. La vérification exclut les comparaisons directes aux abaques de pression externe de 2017 et aux rapports UG-84 par éprouvette. [v0.1.0](https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0) La version 0.1.0 est également disponible sur PyPI et son code source est archivé sur Zenodo. [PyPI 0.1.0](https://pypi.org/project/pressure-vessel-core/0.1.0/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24891668)
+
+### [gas-facility-robot-sim](https://github.com/lyullee/gas-facility-robot-sim)
+
+Ces outils Python comparent les rondes fixes et les nouvelles inspections après alarme des robots Go2 et G1 sur cinq sites gaziers simulés. Les 780 paires de scénarios partagent la même ronde avant alarme. La comparaison porte donc sur la réaction après détection. Les performances sur le terrain restent à vérifier.
+
+[VALIDATION.md](https://github.com/lyullee/gas-facility-robot-sim/blob/main/VALIDATION.md) · [RESULTS.md](https://github.com/lyullee/gas-facility-robot-sim/blob/main/docs/RESULTS.md)
 
 ### [piping-core-h2](https://github.com/lyullee/piping-core-h2)
 

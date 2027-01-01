@@ -66,6 +66,15 @@
       "readmeSha256": "fb1fa05941e5a140b8b641f7672dc966d5409522a732d5ce1716b99640d16dcd"
     },
     {
+      "name": "gas-facility-robot-sim",
+      "description": "Research source and synthetic paired evaluation for quadruped and humanoid gas-facility inspection, with an external gas-simulation runtime.",
+      "defaultBranch": "main",
+      "pushedAt": "2027-01-01T04:04:22Z",
+      "archived": false,
+      "readmePath": "README.md",
+      "readmeSha256": "629b24f89560835af4b58a7f766b8e0d628b7aaa205dcc716210f0ea1b028df1"
+    },
+    {
       "name": "h2physics",
       "description": "Composable Python models for hydrogen production, storage, transfer and safety research.",
       "defaultBranch": "main",

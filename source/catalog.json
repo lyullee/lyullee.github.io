@@ -1,5 +1,5 @@
 {
-  "reviewDate": "2026-12-22",
+  "reviewDate": "2026-12-31",
   "categories": [
     [
       "monitoring-diagnostics-toolkit",
@@ -18,7 +18,8 @@
       "pha-core-public",
       "piping-core",
       "pressure-vessel-core",
-      "piping-core-h2"
+      "piping-core-h2",
+      "gas-facility-robot-sim"
     ],
     [
       "saga-py",
@@ -99,6 +100,7 @@
     "piping-core": "PipingCore",
     "pressure-vessel-core": "PressureVesselCore",
     "ammonia-safety-portfolios": "Ammonia Safety Portfolios",
+    "gas-facility-robot-sim": "Gas Facility Robot Inspection Simulator",
     "piping-core-h2": "Piping Core H₂",
     "SwiftFlowDispersion": "SwiftFlow Dispersion"
   }
