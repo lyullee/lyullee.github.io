@@ -23,7 +23,7 @@ Mes travaux couvrent aussi la présélection des systèmes d’ammoniac, la sép
 
 Mes outils couvrent désormais aussi la surveillance des procédés, la fiabilité humaine, l’inspection fondée sur le risque et la TEA/comptabilité environnementale partielle du biométhane.
 
-> Guide localisé du README principal en anglais : objectifs, fonctions et limites des preuves pour 42 projets. Les détails techniques figurent dans la version anglaise et les dépôts. Revue : 2026-12-31 ; les calculs de validation n’ont pas été réexécutés indépendamment pour cette mise à jour.
+> Guide localisé du README principal en anglais : objectifs, fonctions et limites des preuves pour 42 projets. Les détails techniques figurent dans la version anglaise et les dépôts. Revue : 2027-01-01 ; les calculs de validation n’ont pas été réexécutés indépendamment pour cette mise à jour.
 
 ## Publications scientifiques
 
@@ -94,6 +94,8 @@ Bibliothèque Python sous licence MIT couvrant 37 calculs et contrôles de justi
 Ces outils Python comparent les rondes fixes et les nouvelles inspections après alarme des robots Go2 et G1 sur cinq sites gaziers simulés. Les 780 paires de scénarios partagent la même ronde avant alarme. La comparaison porte donc sur la réaction après détection. Les performances sur le terrain restent à vérifier.
 
 [VALIDATION.md](https://github.com/lyullee/gas-facility-robot-sim/blob/main/VALIDATION.md) · [RESULTS.md](https://github.com/lyullee/gas-facility-robot-sim/blob/main/docs/RESULTS.md)
+
+Le projet documente les installations en environnement vierge sous Windows et Linux. Avant la séparation des trajets, les deux méthodes ont détecté une fuite dans 224 des 240 conditions simulées avec fuite. [PyPI 0.1.0a2](https://pypi.org/project/gas-facility-robot-sim/0.1.0a2/) · [Zenodo](https://doi.org/10.5281/zenodo.25858698) · [CI](https://github.com/lyullee/gas-facility-robot-sim/actions/runs/53094264015)
 
 ### [piping-core-h2](https://github.com/lyullee/piping-core-h2)
 
@@ -248,6 +250,8 @@ Ancienne édition Java 21/Spring Boot de SAGA conservée séparément. Tika, Luc
 Logiciel de recherche sous licence MIT pour la dispersion 3D de l’hydrogène autour d’obstacles au cours du temps. Il combine des champs de vent diagnostiques, un transport par volumes finis et un modèle de source cryogénique facultatif.
 
 Le rapport compare sept essais FFI d’hydrogène liquide et 210 échantillons appariés. Les six démonstrations utilisent des entrées synthétiques. Les performances sur site et des capteurs nécessitent une validation distincte. L’archive v0.1.0a4 est enregistrée sur Zenodo. [Rapport de validation](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25386937) Le projet rapporte avoir reproduit les six cas synthétiques avec obstacles à partir du wheel public 0.1.0a4, sous Windows x64 et Python 3.12. [PyPI 0.1.0a4](https://pypi.org/project/swiftflow-dispersion/0.1.0a4/) · [CI](https://github.com/lyullee/SwiftFlowDispersion/actions/runs/50311406974) La préversion de recherche v0.1.0a4 sur GitHub documente 96 simulations de présélection de vapeur froide et 24 comparaisons isothermes avec une référence basée sur OpenFOAM, sur une implantation BAM simplifiée à deux bâtiments. Le projet rapporte 207 tests de régression réussis. La CFD cryogénique couplée et les performances des alarmes sur site restent hors du périmètre de la comparaison. [v0.1.0a4](https://github.com/lyullee/SwiftFlowDispersion/releases/tag/v0.1.0a4) · [BAM](https://github.com/lyullee/SwiftFlowDispersion/tree/v0.1.0a4/research/bam-screening) La version alpha de recherche v0.1.0a5 sur GitHub ajoute la réutilisation des champs de vent stationnaires et le criblage de l’exposition des équipements. Sur les 360 cas BAM de transport isotherme passif rapportés, les volumes de nuage au seuil et les durées de dépassement aux récepteurs concordent avec les calculs directs. Le projet rapporte 210 tests et 32 sous-tests réussis. [v0.1.0a5](https://github.com/lyullee/SwiftFlowDispersion/releases/tag/v0.1.0a5) · [BAM 360](https://github.com/lyullee/SwiftFlowDispersion/tree/v0.1.0a5/research/bam-screening/facility-reuse)
+
+La branche main permet un pas de temps local sur un maillage raffiné avec vent variable et débit de vapeur imposé. Box056 vérifie la cohérence numérique. La validation sur site reste à faire. [Box056](https://github.com/lyullee/SwiftFlowDispersion/blob/main/docs/BOX056_RESULTS.md)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 

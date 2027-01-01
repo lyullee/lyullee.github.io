@@ -23,7 +23,7 @@
 
 プロセス異常監視、人間信頼性、リスクベース検査、バイオメタンTEAと部分環境会計にも研究を拡張しています。
 
-> 英語版メインREADMEをもとにした各言語向けガイドです。42プロジェクトの目的・機能・根拠の範囲を要約しています。詳細は英語版と各リポジトリをご参照ください。確認日：2026-12-31。今回の更新では検証計算を独立に再実行していません。
+> 英語版メインREADMEをもとにした各言語向けガイドです。42プロジェクトの目的・機能・根拠の範囲を要約しています。詳細は英語版と各リポジトリをご参照ください。確認日：2027-01-01。今回の更新では検証計算を独立に再実行していません。
 
 ## 学術誌論文
 
@@ -94,6 +94,8 @@ ASME BPVC Section VIII, Division 1（2017 年版）の一部を対象に、37 �
 ガス施設5か所を模擬した780組の記録をPythonで分析し、Go2とG1の定期巡回と警報後の再点検を比較します。警報前の巡回経路は共通のため、比較対象は検知後の対応です。実地での性能は未検証です。
 
 [VALIDATION.md](https://github.com/lyullee/gas-facility-robot-sim/blob/main/VALIDATION.md) · [RESULTS.md](https://github.com/lyullee/gas-facility-robot-sim/blob/main/docs/RESULTS.md)
+
+Windows と Linux の新規環境での導入を確認した記録があります。経路が分かれる前の模擬漏えい240条件のうち、両方式とも224条件で検知しました。 [PyPI 0.1.0a2](https://pypi.org/project/gas-facility-robot-sim/0.1.0a2/) · [Zenodo](https://doi.org/10.5281/zenodo.25858698) · [CI](https://github.com/lyullee/gas-facility-robot-sim/actions/runs/53094264015)
 
 ### [piping-core-h2](https://github.com/lyullee/piping-core-h2)
 
@@ -248,6 +250,8 @@ API-RP-581リスクベース検査計算を独立作成した非公式Python実�
 障害物周辺の水素の時間変化を三次元でモデル化する MIT ライセンスの研究ソフトウェアです。診断風速場、有限体積輸送、選択式の極低温放出源モデルを組み合わせます。
 
 公開検証記録は FFI の液体水素試験 7 件と対応する 210 試料を比較しています。障害物のデモ 6 件は合成入力を使用します。現場とセンサーの性能には別途検証が必要です。v0.1.0a4 は Zenodo に登録されています。 [検証記録](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25386937) 公開 wheel 0.1.0a4 を使い、Windows x64 と Python 3.12 で合成障害物ケース 6 件すべてを再現したとプロジェクトは報告しています。 [PyPI 0.1.0a4](https://pypi.org/project/swiftflow-dispersion/0.1.0a4/) · [CI](https://github.com/lyullee/SwiftFlowDispersion/actions/runs/50311406974) GitHub の研究用プレリリース v0.1.0a4 は、BAM の簡略化した建物2棟の配置を用いた低温蒸気のスクリーニング計算96件と、OpenFOAM ベースの参照モデルとの等温比較24件を公開しています。プロジェクトは回帰テスト207件の合格を報告しています。連成極低温 CFD と現場の警報性能は比較範囲外です。 [v0.1.0a4](https://github.com/lyullee/SwiftFlowDispersion/releases/tag/v0.1.0a4) · [BAM](https://github.com/lyullee/SwiftFlowDispersion/tree/v0.1.0a4/research/bam-screening) GitHub の研究用アルファ版 v0.1.0a5 では、定常風場の再利用と設備の曝露スクリーニングが加わりました。報告された BAM の等温パッシブスカラー検証360ケースでは、再利用と直接計算でしきい値以上の雲体積と受容点のしきい値超過時間が一致しました。プロジェクトは210件のテストと32件のサブテストの合格を報告しています。 [v0.1.0a5](https://github.com/lyullee/SwiftFlowDispersion/releases/tag/v0.1.0a5) · [BAM 360](https://github.com/lyullee/SwiftFlowDispersion/tree/v0.1.0a5/research/bam-screening/facility-reuse)
+
+main ブランチでは、風と指定した蒸気放出率が変化する場合に細分化した格子で局所時間刻みを使えます。Box056 は数値の整合性を確認した事例で、現地検証は未実施です。 [Box056](https://github.com/lyullee/SwiftFlowDispersion/blob/main/docs/BOX056_RESULTS.md)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 

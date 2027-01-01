@@ -23,7 +23,7 @@
 
 近期工具还扩展到过程异常监测、人因可靠性、风险检验及生物甲烷TEA与部分环境核算。
 
-> 本页是英文主 README 的本地化项目指南，概述42个项目的目标、功能和证据边界。详细技术信息请参阅英文主页和各项目仓库。审查日期：2026-12-31；此次简介更新未独立重新运行验证计算。
+> 本页是英文主 README 的本地化项目指南，概述42个项目的目标、功能和证据边界。详细技术信息请参阅英文主页和各项目仓库。审查日期：2027-01-01；此次简介更新未独立重新运行验证计算。
 
 ## 学术期刊论文
 
@@ -94,6 +94,8 @@ Wonsik Oh, **Ugwiyeon Lee**, Jung-Suk Oh · 通讯作者 · KCI · Journal of th
 该 Python 工具分析五个模拟燃气设施中的 780 对案例，比较 Go2 和 G1 机器人的固定巡逻与报警后复查。两种方案在报警前采用相同的巡逻路线，因此比较的是报警后的响应。现场性能尚未验证。
 
 [VALIDATION.md](https://github.com/lyullee/gas-facility-robot-sim/blob/main/VALIDATION.md) · [RESULTS.md](https://github.com/lyullee/gas-facility-robot-sim/blob/main/docs/RESULTS.md)
+
+项目记录了在 Windows 和 Linux 全新环境中的安装检查。路线分开前，两种方案均在 240 种模拟泄漏条件中检测到 224 种。 [PyPI 0.1.0a2](https://pypi.org/project/gas-facility-robot-sim/0.1.0a2/) · [Zenodo](https://doi.org/10.5281/zenodo.25858698) · [CI](https://github.com/lyullee/gas-facility-robot-sim/actions/runs/53094264015)
 
 ### [piping-core-h2](https://github.com/lyullee/piping-core-h2)
 
@@ -248,6 +250,8 @@ PSA-Dyna是一维非等温多组分PSA/VPSA动态模型，包含有限体积床�
 采用 MIT 许可的研究软件，模拟障碍物周围随时间变化的三维氢气扩散。它结合诊断风场、有限体积输运及可选的低温源模型。
 
 公开验证记录比较了七次 FFI 液氢试验及 210 个匹配样本。六个障碍物演示使用合成输入。现场与传感器性能须另行验证。v0.1.0a4 软件存档已在 Zenodo 注册。 [验证记录](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25386937) 项目报告称，使用公开的 0.1.0a4 wheel，在 Windows x64 与 Python 3.12 环境中复现了全部六个合成障碍物案例。 [PyPI 0.1.0a4](https://pypi.org/project/swiftflow-dispersion/0.1.0a4/) · [CI](https://github.com/lyullee/SwiftFlowDispersion/actions/runs/50311406974) GitHub 研究预发行版 v0.1.0a4 公开了基于 BAM 简化双建筑布局的 96 个低温蒸气筛选模拟和 24 个与 OpenFOAM 参考模型的等温对比案例。项目报告 207 项回归测试通过。耦合低温 CFD 和现场报警性能超出此次比较范围。 [v0.1.0a4](https://github.com/lyullee/SwiftFlowDispersion/releases/tag/v0.1.0a4) · [BAM](https://github.com/lyullee/SwiftFlowDispersion/tree/v0.1.0a4/research/bam-screening) GitHub 研究预发行版 v0.1.0a5 新增稳态风场复用和设备暴露筛选。项目报告的 360 个 BAM 等温被动标量基准案例中，复用与直接计算所得的超阈值云团体积和受体超阈值持续时间一致。项目报告 210 项测试和 32 项子测试通过。 [v0.1.0a5](https://github.com/lyullee/SwiftFlowDispersion/releases/tag/v0.1.0a5) · [BAM 360](https://github.com/lyullee/SwiftFlowDispersion/tree/v0.1.0a5/research/bam-screening/facility-reuse)
+
+main 分支支持在风况和指定蒸气释放率变化时对加密网格采用局部时间步长。Box056 检查了数值一致性，现场验证尚待开展。 [Box056](https://github.com/lyullee/SwiftFlowDispersion/blob/main/docs/BOX056_RESULTS.md)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 

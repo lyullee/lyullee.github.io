@@ -23,7 +23,7 @@ Weitere Themen sind Ammoniakversorgung, dynamische PSA/VPSA-Trennung sowie zeita
 
 Hinzugekommen sind Prozessüberwachung, menschliche Zuverlässigkeit, risikobasierte Inspektion sowie Biomethan-TEA und partielle Umweltbilanzierung.
 
-> Lokalisierter Leitfaden zum englischen Haupt-README mit Zielen, Funktionen und Evidenzgrenzen aller 42 Projekte. Technische Einzelheiten stehen im englischen Text und in den Repositories. Prüfdatum: 2026-12-31; Validierungsrechnungen wurden für diese Profiländerung nicht unabhängig wiederholt.
+> Lokalisierter Leitfaden zum englischen Haupt-README mit Zielen, Funktionen und Evidenzgrenzen aller 42 Projekte. Technische Einzelheiten stehen im englischen Text und in den Repositories. Prüfdatum: 2027-01-01; Validierungsrechnungen wurden für diese Profiländerung nicht unabhängig wiederholt.
 
 ## Fachpublikationen
 
@@ -94,6 +94,8 @@ MIT-lizenzierte Python-Bibliothek mit 37 ausgewählten Berechnungen und Nachweis
 Die Python-Werkzeuge vergleichen feste Kontrollgänge und Nachkontrollen nach einem Alarm für Go2 und G1 in fünf simulierten Gasanlagen. Bei allen 780 Szenariopaaren ist die Route vor dem Alarm identisch. Verglichen wird daher die Reaktion nach der Erkennung. Die Leistung im Feld ist ungeprüft.
 
 [VALIDATION.md](https://github.com/lyullee/gas-facility-robot-sim/blob/main/VALIDATION.md) · [RESULTS.md](https://github.com/lyullee/gas-facility-robot-sim/blob/main/docs/RESULTS.md)
+
+Das Projekt dokumentiert Neuinstallationen unter Windows und Linux. Vor der Routentrennung erkannten beide Verfahren in 224 von 240 simulierten Leckfällen das Leck. [PyPI 0.1.0a2](https://pypi.org/project/gas-facility-robot-sim/0.1.0a2/) · [Zenodo](https://doi.org/10.5281/zenodo.25858698) · [CI](https://github.com/lyullee/gas-facility-robot-sim/actions/runs/53094264015)
 
 ### [piping-core-h2](https://github.com/lyullee/piping-core-h2)
 
@@ -248,6 +250,8 @@ Separat erhaltene ältere Java-21-/Spring-Boot-Ausgabe von SAGA. Tika, Lucene/No
 MIT-lizenzierte Forschungssoftware für die zeitaufgelöste 3D-Ausbreitung von Wasserstoff um Hindernisse. Sie verbindet diagnostische Windfelder, Finite-Volumen-Transport und optionale kryogene Quellmodelle.
 
 Der Bericht vergleicht sieben FFI-Flüssigwasserstoffversuche und 210 zugeordnete Stichproben. Die sechs Hindernisbeispiele verwenden synthetische Eingaben. Standort- und Sensorleistung erfordern eine eigene Validierung. Das Softwarearchiv v0.1.0a4 ist auf Zenodo registriert. [Validierungsbericht](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25386937) Das Projekt berichtet, alle sechs synthetischen Hindernisfälle mit dem öffentlichen Wheel 0.1.0a4 unter Windows x64 und Python 3.12 reproduziert zu haben. [PyPI 0.1.0a4](https://pypi.org/project/swiftflow-dispersion/0.1.0a4/) · [CI](https://github.com/lyullee/SwiftFlowDispersion/actions/runs/50311406974) Die Forschungsvorabversion v0.1.0a4 auf GitHub dokumentiert 96 Screening-Simulationen mit kaltem Dampf und 24 isotherme Vergleiche mit einer OpenFOAM-basierten Referenz für ein vereinfachtes BAM-Gelände mit zwei Gebäuden. Das Projekt meldet 207 bestandene Regressionstests. Gekoppelte kryogene CFD und die Leistung von Alarmen am Standort liegen außerhalb des Vergleichs. [v0.1.0a4](https://github.com/lyullee/SwiftFlowDispersion/releases/tag/v0.1.0a4) · [BAM](https://github.com/lyullee/SwiftFlowDispersion/tree/v0.1.0a4/research/bam-screening) Die Forschungs-Alpha v0.1.0a5 auf GitHub ergänzt die Wiederverwendung stationärer Windfelder und das Screening der Exposition von Anlagenausrüstung. In den berichteten 360 BAM-Benchmarkfällen mit passivem isothermem Transport stimmten Schwellenwert-Wolkenvolumina und Überschreitungsdauern an Rezeptoren mit der direkten Berechnung überein. Das Projekt meldet 210 bestandene Tests und 32 bestandene Untertests. [v0.1.0a5](https://github.com/lyullee/SwiftFlowDispersion/releases/tag/v0.1.0a5) · [BAM 360](https://github.com/lyullee/SwiftFlowDispersion/tree/v0.1.0a5/research/bam-screening/facility-reuse)
+
+Der main-Zweig unterstützt lokale Zeitschritte im verfeinerten Gitter bei wechselndem Wind und vorgegebener Dampffreisetzung. Box056 prüft die numerische Konsistenz. Die Feldvalidierung steht aus. [Box056](https://github.com/lyullee/SwiftFlowDispersion/blob/main/docs/BOX056_RESULTS.md)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 

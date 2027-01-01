@@ -113,6 +113,8 @@ The Python tools compare fixed patrols with post-alarm inspections by Go2 and G1
 
 [VALIDATION.md](https://github.com/lyullee/gas-facility-robot-sim/blob/main/VALIDATION.md) · [RESULTS.md](https://github.com/lyullee/gas-facility-robot-sim/blob/main/docs/RESULTS.md)
 
+The project reports clean installs on Windows and Linux. Both patrol strategies detected leaks in 224 of 240 simulated conditions before their routes diverged. [PyPI 0.1.0a2](https://pypi.org/project/gas-facility-robot-sim/0.1.0a2/) · [Zenodo](https://doi.org/10.5281/zenodo.25858698) · [CI](https://github.com/lyullee/gas-facility-robot-sim/actions/runs/53094264015)
+
 ### [piping-core-h2](https://github.com/lyullee/piping-core-h2)
 
 MIT-licensed Python 3.12+ library for standalone hydrogen piping pressure, stress and thermal calculations. The optional extractor and catalog workflows for ASME B31.12-2014 require separately supplied authorized reference data.
@@ -287,6 +289,8 @@ The earlier Java/Spring Boot SAGA implementation, preserved as a separate source
 MIT-licensed research software for time-resolved 3D hydrogen dispersion around obstacles. It combines diagnostic wind fields with finite-volume transport and optional cryogenic source physics.
 
 The reported FFI comparison covers seven liquid-hydrogen trials and 210 matched samples. The six obstacle demonstrations use synthetic inputs. Site and sensor performance require separate validation. The v0.1.0a4 software archive is registered on Zenodo. [Validation record](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25386937) The project reports reproducing all six synthetic obstacle cases from the public 0.1.0a4 wheel on Windows x64 with Python 3.12. [PyPI 0.1.0a4](https://pypi.org/project/swiftflow-dispersion/0.1.0a4/) · [CI](https://github.com/lyullee/SwiftFlowDispersion/actions/runs/50311406974) The GitHub research pre-release v0.1.0a4 documents 96 cold-vapor screening simulations and 24 isothermal comparisons with an OpenFOAM-based reference on a simplified BAM two-building layout. The project reports 207 passing regression tests. Coupled cryogenic CFD and site alarm performance remain outside the comparison. [v0.1.0a4](https://github.com/lyullee/SwiftFlowDispersion/releases/tag/v0.1.0a4) · [BAM](https://github.com/lyullee/SwiftFlowDispersion/tree/v0.1.0a4/research/bam-screening) GitHub research alpha v0.1.0a5 adds reusable stationary wind fields and equipment exposure screening. In the reported 360-case passive isothermal BAM benchmark, the reuse and direct runs agreed on threshold cloud volumes and receptor exceedance durations. The project reports 210 passing tests and 32 passing subtests. [v0.1.0a5](https://github.com/lyullee/SwiftFlowDispersion/releases/tag/v0.1.0a5) · [BAM 360](https://github.com/lyullee/SwiftFlowDispersion/tree/v0.1.0a5/research/bam-screening/facility-reuse)
+
+The main branch supports local time stepping on a refined grid with changing winds and prescribed vapor releases. Box056 checks numerical consistency, and field validation remains open. [Box056](https://github.com/lyullee/SwiftFlowDispersion/blob/main/docs/BOX056_RESULTS.md)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 
@@ -507,4 +511,4 @@ For research collaboration, hydrogen-safety modelling or scientific-software dis
 
 Consult each repository's licence, citation metadata/DOI, data policy and validation record before reuse. The descriptions here preserve the repositories' stated research boundaries; they do not independently certify safety-related outputs.
 
-<sub>Public-repository review: 2026-12-31 · 42 research projects + profile and website repositories (44 public repositories).</sub>
+<sub>Public-repository review: 2027-01-01 · 42 research projects + profile and website repositories (44 public repositories).</sub>

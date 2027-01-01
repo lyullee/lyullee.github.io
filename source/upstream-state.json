@@ -69,10 +69,10 @@
       "name": "gas-facility-robot-sim",
       "description": "Research source and synthetic paired evaluation for quadruped and humanoid gas-facility inspection, with an external gas-simulation runtime.",
       "defaultBranch": "main",
-      "pushedAt": "2027-01-01T04:04:22Z",
+      "pushedAt": "2027-01-01T05:29:53Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "629b24f89560835af4b58a7f766b8e0d628b7aaa205dcc716210f0ea1b028df1"
+      "readmeSha256": "c63081624bb9a99977ee000eef0b7113f63f7e3bc6bc98f46b6a678444b15da2"
     },
     {
       "name": "h2physics",
@@ -375,10 +375,10 @@
       "name": "SwiftFlowDispersion",
       "description": "Fast 3D gas dispersion for industrial digital twins",
       "defaultBranch": "main",
-      "pushedAt": "2026-12-19T00:38:22Z",
+      "pushedAt": "2027-01-01T05:26:56Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "b170cc10230710d0fbe0f71368c20f99a81f75124f5a9f1c66a3e2d6ca1f2b49"
+      "readmeSha256": "8fcaf5fd0b7f450c032bac9a171a934ff2ad9c27349d7a81314af06c588d591e"
     }
   ]
 }

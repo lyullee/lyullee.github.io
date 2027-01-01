@@ -23,7 +23,7 @@
 
 최근에는 공정 이상 탐지, 인적 신뢰도, 위험기반검사와 바이오메탄 TEA·부분 환경 회계까지 연구 도구를 확장하고 있습니다.
 
-> 이 페이지는 영어 메인 README의 현지화된 프로젝트 안내입니다. 42개 프로젝트의 목적·기능·근거 범위를 요약하며 상세 기술 설명은 영어 메인과 각 저장소에서 확인할 수 있습니다. 검토일: 2026-12-31. 이번 프로필 수정에서 검증 계산을 독립적으로 재실행하지 않았습니다.
+> 이 페이지는 영어 메인 README의 현지화된 프로젝트 안내입니다. 42개 프로젝트의 목적·기능·근거 범위를 요약하며 상세 기술 설명은 영어 메인과 각 저장소에서 확인할 수 있습니다. 검토일: 2027-01-01. 이번 프로필 수정에서 검증 계산을 독립적으로 재실행하지 않았습니다.
 
 ## 학술지 논문
 
@@ -94,6 +94,8 @@ ASME BPVC Section VIII, Division 1(2017)의 일부 계산과 근거 확인을 �
 가스시설 5곳을 모사한 시나리오 780쌍을 Python으로 분석해 Go2와 G1 로봇의 고정 순찰과 경보 후 재점검을 비교합니다. 경보 전에는 두 방식이 같은 경로를 순찰하므로 비교 대상은 탐지 후 대응입니다. 실제 현장에서의 성능은 검증되지 않았습니다.
 
 [VALIDATION.md](https://github.com/lyullee/gas-facility-robot-sim/blob/main/VALIDATION.md) · [RESULTS.md](https://github.com/lyullee/gas-facility-robot-sim/blob/main/docs/RESULTS.md)
+
+프로젝트는 Windows와 Linux의 새 환경에서 설치를 확인했습니다. 두 방식은 경로가 갈라지기 전 모의 누출 조건 240건 중 각각 224건을 탐지했습니다. [PyPI 0.1.0a2](https://pypi.org/project/gas-facility-robot-sim/0.1.0a2/) · [Zenodo](https://doi.org/10.5281/zenodo.25858698) · [CI](https://github.com/lyullee/gas-facility-robot-sim/actions/runs/53094264015)
 
 ### [piping-core-h2](https://github.com/lyullee/piping-core-h2)
 
@@ -248,6 +250,8 @@ Java 21/Spring Boot 기반 SAGA 초기 구현을 독립 보존합니다. Tika, L
 장애물 주변의 시간별 3차원 수소 확산을 모델링하는 MIT 라이선스 연구 소프트웨어입니다. 진단 바람장, 유한체적 수송, 선택형 극저온 방출원 모델을 결합합니다.
 
 공개 검증 기록은 FFI 액체수소 시험 7건과 대응 표본 210개를 비교합니다. 장애물 실증 예시 6개에는 합성 입력을 사용합니다. 현장 및 센서 성능에는 별도 검증이 필요합니다. v0.1.0a4 소프트웨어 보존본은 Zenodo에 등록됐습니다. [검증 기록](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25386937) 프로젝트는 Windows x64의 Python 3.12에서 공개 0.1.0a4 wheel로 합성 장애물 사례 6개를 모두 재현했다고 보고합니다. [PyPI 0.1.0a4](https://pypi.org/project/swiftflow-dispersion/0.1.0a4/) · [CI](https://github.com/lyullee/SwiftFlowDispersion/actions/runs/50311406974) GitHub 연구용 프리릴리스 v0.1.0a4는 BAM의 단순화된 2동 배치에서 저온 증기 선별 모의 96건과 OpenFOAM 기반 참조 모델을 이용한 등온 비교 24건을 공개합니다. 프로젝트는 회귀 시험 207건 통과를 보고합니다. 결합 극저온 CFD와 현장 경보 성능은 비교 범위 밖입니다. [v0.1.0a4](https://github.com/lyullee/SwiftFlowDispersion/releases/tag/v0.1.0a4) · [BAM](https://github.com/lyullee/SwiftFlowDispersion/tree/v0.1.0a4/research/bam-screening) GitHub 연구용 알파 v0.1.0a5는 정상 바람장 재사용과 설비 노출 선별을 추가했습니다. 프로젝트가 보고한 BAM 수동 스칼라 등온 벤치마크 360건에서 재사용 방식과 직접 계산의 임계 농도 이상 구름 부피 및 수용점별 임계값 초과 시간이 일치했습니다. 프로젝트는 시험 210건과 하위 시험 32건 통과를 보고합니다. [v0.1.0a5](https://github.com/lyullee/SwiftFlowDispersion/releases/tag/v0.1.0a5) · [BAM 360](https://github.com/lyullee/SwiftFlowDispersion/tree/v0.1.0a5/research/bam-screening/facility-reuse)
+
+main 브랜치에서는 바람과 증기 방출량이 변할 때 격자를 세분한 구역에 별도의 시간 간격을 적용할 수 있습니다. Box056은 수치 일관성을 확인한 사례이며 현장 검증은 남아 있습니다. [Box056](https://github.com/lyullee/SwiftFlowDispersion/blob/main/docs/BOX056_RESULTS.md)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 
