@@ -187,6 +187,8 @@ Hydrogen Lab 0.1.1 结合 ASE 与 MACE 或 CHGNet，计算铁和钢中的氢扩�
 
 0.1.3 将网页监控和远程控制界面纳入 Python 软件包，并更新模拟灭火、喷淋可视化、放空流量计量、维修后恢复和 3D 显示重置。GitHub 记录显示，该版本通过了专项软件检查。 [GitHub 0.1.3](https://github.com/lyullee/hydrogen-station-sim/releases/tag/v0.1.3) · [PyPI 0.1.3](https://pypi.org/project/hydrogen-station-sim/0.1.3/)
 
+可选的 Adot All 原型解释模拟读数，不控制设备。试点使用的是移植到 0.1.3 之前的 0.1.2 版。 [Adot All](https://github.com/lyullee/hydrogen-station-sim/blob/main/integrations/adot/PILOT.ko.md)
+
 ### [lh2dt_models](https://github.com/lyullee/lh2dt_models)
 
 用热力学状态及质量、能量流组合液氢储罐、管道、阀门、泵和汽化器的Python库。支持稳态/动态网络、传感器/HART观测及公开基准。验证按组件划定；发行名为lh2dt_models，同时支持lh2dt导入。
@@ -240,6 +242,8 @@ PSA-Dyna是一维非等温多组分PSA/VPSA动态模型，包含有限体积床�
 面向韩国燃气标准、法规和HAZOP的Python/FastAPI知识助手。支持独立文档对话、韩英操作、证据校验及数字孪生对话/选定传感器接口。基于文档的回答需要合法本地语料及服务密钥，不控制真实设备。
 
 2.0.2 支持与模拟器 0.1.3 直接联动分析，区分当前火焰检测、保留的告警和信号质量。两个版本都将出站网页请求限制为 HTTP(S)，并强化了 XML 解析。SAGA-PY 发布记录报告 205 项软件测试通过、1 项跳过。 [GitHub 2.0.2](https://github.com/lyullee/saga-py/releases/tag/v2.0.2)
+
+可选的 Adot All 对话功能可检索公开文档并提供本地备用回答。默认启动时非官方网关处于关闭状态。 [Adot All](https://github.com/lyullee/saga-py/blob/main/docs/ADOT.ko.md)
 
 ### [saga-sts](https://github.com/lyullee/saga-sts)
 

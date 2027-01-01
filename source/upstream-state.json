@@ -114,10 +114,10 @@
       "name": "hydrogen-station-sim",
       "description": "Physics-based hydrogen refueling station digital twin with sensor HAZOP and 3D monitoring.",
       "defaultBranch": "main",
-      "pushedAt": "2026-12-05T02:34:44Z",
+      "pushedAt": "2027-01-01T05:37:11Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "c96bf753db437c6c8887d9941554351ecc8405f2425a5dc9b84bfea617529efb"
+      "readmeSha256": "8ecb0dbcafbd9f2a8d9d6bb6f41ddc0b4df0696556591382248bcc075f18b545"
     },
     {
       "name": "lh2-process-simulator",
@@ -339,10 +339,10 @@
       "name": "saga-py",
       "description": "Python/FastAPI gas-safety knowledge assistant with document-grounded Korean/English chat, HAZOP retrieval, and digital-twin explanation APIs.",
       "defaultBranch": "main",
-      "pushedAt": "2026-12-05T02:35:03Z",
+      "pushedAt": "2027-01-01T05:37:08Z",
       "archived": false,
       "readmePath": "README.md",
-      "readmeSha256": "a1b9e1c742dece2fb17dc1719fa61170df11e43f3d0c7422875647199a26e087"
+      "readmeSha256": "4fdf20f15d01aa8c3f2c290898db42a7f3db35513637fba9ffda349b107028ed"
     },
     {
       "name": "saga-sts",

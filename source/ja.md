@@ -187,6 +187,8 @@ SI 単位を明示した温度・圧力・流量・在庫・位置センサー�
 
 0.1.3 はウェブ監視画面と遠隔操作画面を Python パッケージに同梱し、模擬消火、散水表示、ベント流量計測、修理後の復旧、3D 表示のリセットを更新しました。GitHub の記録では対象を絞ったソフトウェア検査に合格しています。 [GitHub 0.1.3](https://github.com/lyullee/hydrogen-station-sim/releases/tag/v0.1.3) · [PyPI 0.1.3](https://pypi.org/project/hydrogen-station-sim/0.1.3/)
 
+任意で利用できる Adot All の試作機能は模擬計測値を説明し、機器の制御は行いません。予備試験は 0.1.3 への移植前に 0.1.2 で行われました。 [Adot All](https://github.com/lyullee/hydrogen-station-sim/blob/main/integrations/adot/PILOT.ko.md)
+
 ### [lh2dt_models](https://github.com/lyullee/lh2dt_models)
 
 熱力学状態と質量・エネルギー流で液体水素タンク、配管、弁、ポンプ、気化器を組み立てるPythonライブラリです。定常・動的ネットワーク、センサー/HART観測、公開ベンチマークを備えます。検証は構成要素ごとで、配布名lh2dt_modelsとlh2dt importをサポートします。
@@ -240,6 +242,8 @@ API-RP-581リスクベース検査計算を独立作成した非公式Python実�
 韓国のガス基準・法令・HAZOP向けPython/FastAPI知識支援サービスです。独立チャット、韓英対応、根拠確認とツイン会話・選択センサーAPIを備えます。文書回答には適法なローカル資料と認証情報が必要で、実設備を制御しません。
 
 2.0.2 はシミュレーター 0.1.3 からの直接分析に対応し、現在の火炎検知、保持された警報、信号品質を区別します。両リリースとも外部へのウェブ要求を HTTP(S) に制限し、XML 解析を強化しました。SAGA-PY のリリース記録ではソフトウェアテスト 205 件が合格し、1 件がスキップされています。 [GitHub 2.0.2](https://github.com/lyullee/saga-py/releases/tag/v2.0.2)
+
+オプションの Adot All チャットは公開文書を検索し、必要に応じてローカルで代替回答を返します。標準起動時は非公式ゲートウェイが無効です。 [Adot All](https://github.com/lyullee/saga-py/blob/main/docs/ADOT.ko.md)
 
 ### [saga-sts](https://github.com/lyullee/saga-sts)
 

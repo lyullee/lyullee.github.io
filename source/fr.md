@@ -187,6 +187,8 @@ Prototype de jumeau numérique physique d’une station hydrogène : stockage, c
 
 La version 0.1.3 inclut la supervision web et la télécommande dans le paquet Python. Elle met à jour la simulation de l’extinction, la visualisation de l’aspersion, la mesure du débit de mise à l’évent, la remise en service après réparation et la réinitialisation de l’affichage 3D. GitHub indique que les vérifications logicielles ciblées ont réussi. [GitHub 0.1.3](https://github.com/lyullee/hydrogen-station-sim/releases/tag/v0.1.3) · [PyPI 0.1.3](https://pypi.org/project/hydrogen-station-sim/0.1.3/)
 
+Le prototype optionnel Adot All explique les mesures simulées sans commander les équipements. L’essai pilote a utilisé la version 0.1.2 avant le portage vers 0.1.3. [Adot All](https://github.com/lyullee/hydrogen-station-sim/blob/main/integrations/adot/PILOT.ko.md)
+
 ### [lh2dt_models](https://github.com/lyullee/lh2dt_models)
 
 Bibliothèque Python de composants LH₂ composables, avec états thermodynamiques et flux de masse/énergie explicites : réservoirs, conduites, vannes, pompes et vaporiseurs. Réseaux stationnaires/dynamiques, observations capteurs/HART et références publiques ; validation propre à chaque composant. Distribution lh2dt_models, import lh2dt également disponible.
@@ -240,6 +242,8 @@ Outil indépendant de présélection des conséquences et de recherche sur les g
 Assistant Python/FastAPI pour les normes coréennes du gaz, le droit et HAZOP : dialogue documentaire, coréen/anglais, validation des preuves et API de conversation/analyse de capteurs du jumeau. Les réponses documentées nécessitent un corpus local licite et des identifiants fournisseur. Le service ne commande pas les équipements physiques.
 
 La version 2.0.2 prend en charge l’analyse directe pour le simulateur 0.1.3 et distingue la détection de flamme actuelle, les alarmes maintenues et la qualité du signal. Les deux versions limitent les requêtes web sortantes à HTTP(S) et renforcent l’analyse XML. La publication SAGA-PY indique 205 tests logiciels réussis et un ignoré. [GitHub 2.0.2](https://github.com/lyullee/saga-py/releases/tag/v2.0.2)
+
+Le chat optionnel Adot All consulte des documents publics et propose des réponses locales de secours. La passerelle non officielle reste désactivée au démarrage par défaut. [Adot All](https://github.com/lyullee/saga-py/blob/main/docs/ADOT.ko.md)
 
 ### [saga-sts](https://github.com/lyullee/saga-sts)
 

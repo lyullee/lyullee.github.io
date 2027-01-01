@@ -210,6 +210,8 @@ A physics-based hydrogen-refuelling-station digital-twin prototype that connects
 
 Version 0.1.3 bundles the web monitor and remote controls in the Python package and updates simulated fire suppression, spray visualization, vent metering, recovery after repair, and 3D display reset. GitHub records a passing run of the focused software checks. [GitHub 0.1.3](https://github.com/lyullee/hydrogen-station-sim/releases/tag/v0.1.3) · [PyPI 0.1.3](https://pypi.org/project/hydrogen-station-sim/0.1.3/)
 
+An optional Adot All prototype explains simulated readings without controlling equipment. The pilot used 0.1.2, before the port to 0.1.3. [Adot All](https://github.com/lyullee/hydrogen-station-sim/blob/main/integrations/adot/PILOT.ko.md)
+
 ### [lh2dt_models](https://github.com/lyullee/lh2dt_models)
 
 Composable, first-principles liquid-hydrogen equipment and process-network models for Python. Explicit thermodynamic states and mass/energy flows let researchers connect replaceable components into steady or dynamic networks.
@@ -273,6 +275,8 @@ A Python/FastAPI assistant for Korean gas standards, law and HAZOP analysis, sup
 - **Requirements and limits:** grounded answers require a lawful local document corpus and provider credentials. The public release excludes private PDFs and indexes. Outputs support analysis and training; they do not control physical equipment or replace official regulations.
 
 Version 2.0.2 supports direct analysis for simulator 0.1.3 and distinguishes current flame detection, retained alarms, and signal quality. Both releases restrict outbound web requests to HTTP(S) and use hardened XML parsing. The SAGA-PY release reports 205 software tests passed and one skipped. [GitHub 2.0.2](https://github.com/lyullee/saga-py/releases/tag/v2.0.2)
+
+The optional Adot All chat searches public documents and offers local fallback responses. The default launcher leaves the unofficial gateway off. [Adot All](https://github.com/lyullee/saga-py/blob/main/docs/ADOT.ko.md)
 
 ### [saga-sts](https://github.com/lyullee/saga-sts)
 
